@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartéa Helen</title>
+    <link rel="stylesheet" href="style-clean.css">
+</head>
+<body>
+    <div class="bg-layer"></div>
+    <div class="particles" id="particles"></div>
+
+    <div id="player" class="youtube-player"></div>
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <main class="app-shell">
+        <section class="panel welcome" id="welcome">
+            <div class="panel-copy">
+                <div class="welcome-banner">
+                    <span class="eyebrow">Carta digital</span>
+                    <span class="badge">Para Helen</span>
+                </div>
+                <h1 class="title neon-title">EI!</h1>
+                <p class="welcome-text">Minha anjinha, essa é uma carta muito especial pra você.</p>
+                <button class="btn-open" onclick="openLetter()">Abrir Carta</button>
+            </div>
+        </section>
+
+        <section class="panel letter" id="letter" aria-hidden="true">
+            <div class="letter-backdrop"></div>
+            <div class="letter-card">
+                <button class="btn-close" onclick="closeLetter()">✕</button>
+                <div class="letter-copy">
+                    <h2><span class="white-neon">Sabe?</span><span class="title-subtitle">eu te amo</span></h2>
+                    <div class="title-heart-layer" id="titleHeartLayer"></div>
+                    <div class="letter-body" id="letterBody">
+                        <p class="typing-text"></p>
+                        <p class="typing-text"></p>
+                        <p class="typing-text"></p>
+                        <p class="typing-text"></p>
+                        <p class="typing-text signature"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

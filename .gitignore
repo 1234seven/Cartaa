@@ -1,0 +1,18 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependências (se usar Node.js no futuro)
+node_modules/
+package-lock.json
+
+# Build
+dist/
+build/
